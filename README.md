@@ -14,4 +14,4 @@
 
 **In English:** Food technologist from Germany. I build tools for bakeries and food manufacturers: label checks against specifications, ingredient data, food recall monitoring.
 
-[Impressum](https://alatik.de/impressum.html)
+[LinkedIn](https://www.linkedin.com/in/robert-r%C3%B6%C3%9Fler-3265608/) · [Impressum](https://alatik.de/impressum.html)
