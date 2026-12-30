@@ -37,6 +37,7 @@ PDF, Export, Scan oder Handyfoto genügt. Keine Software, kein Konto, Ergebnis a
 
 | Projekt | Was es Ihnen bringt |
 |---|---|
+| 🌍 **[Rückruf-Weltkarte](https://lotwatch.de/weltkarte.html)** | Neu: 9.941 amtliche Rückrufe und Warnungen auf einer Karte, im Zeitraffer, mit Herkunft, Grund und Link zum Original. |
 | 🌾 **[LotWatch](https://lotwatch.de)** | Rückrufe und Warnungen aus neun amtlichen Quellen in Europa und Nordamerika, jeden Tag neu gesammelt und dem Rohstoff zugeordnet. Über 9.800 Meldungen seit Dezember 2025. Kostenlos: [Rohstoff-Alarm](https://lotwatch.de/alarm.html) per Mail. Für [LotWatch Plus](https://lotwatch.de/plus.html) suche ich Pilotbetriebe. [Projektseite](https://github.com/roebib68/lotwatch) |
 | 🥖 **[Alatik](https://alatik.de)** | Acht Werkzeuge online, vom Rohstoff-Kompass bis zur Filial-Prognose, dazu 25 Ratgeber mit Quellen. Rezeptur-Check für 390 €, Rezeptur und Rohstoff für 1.220 €, [weitere Festpreisangebote](https://alatik.de/festpreise.html) vom Margen-Check bis zum neuen Produkt |
 | 🧰 **[Zackto](https://zackto.de)** | Fünf kostenlose Helfer ohne Konto: Seiten-Checker, SEO-Textcheck, KI-Text-Bereinigung, Werbemail-Check, Werteumrechner |
